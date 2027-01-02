@@ -17,7 +17,7 @@
 <body>
   <header>
     <div class="logo"></div>
-    <h1>Maps for truckdriver</h1>
+    <h1 data-i18n="title">Maps for truckdriver</h1>
     <div class="burger" id="burger" onclick="toggleMenu()">
       <div class="t"></div>
       <div class="t"></div>
@@ -26,32 +26,47 @@
   </header>
   <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
   <nav id="menu">
-    <a class="menulink1" href="index2.html#QRcode">QR-code сайта</a>
+    <a class="menulink1" href="index2.html#QRcode" data-i18n="qr">QR-code сайта</a>
     <!--<a href="">О нас</a>-->
-    <a class="menulink" href="https://siarheikazakevich.github.io/discountCards/">скидочные карты</a>
-    <a class="menulink" href="https://siarheikazakevich.github.io/carCarrierLoader/">загрузка автовоза</a>
+    <a class="menulink" href="https://siarheikazakevich.github.io/discountCards/" data-i18n="discount">скидочные
+      карты</a>
+    <a class="menulink" href="https://siarheikazakevich.github.io/carCarrierLoader/" data-i18n="loader">загрузка
+      автовоза</a>
+    <div class="language-block">
+      <h3 data-i18n="language">Язык:</h3>
+      <div class="language-grid">
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <button class="lang-btn " data-lang="en">EN</button>
+        <button class="lang-btn " data-lang="be">BE</button>
+        <button class="lang-btn " data-lang="uk">UK</button>
 
+        <button class="lang-btn " data-lang="pl">PL</button>
+        <button class="lang-btn " data-lang="lt">LT</button>
+        <button class="lang-btn " data-lang="uz">UZ</button>
+        <button class="lang-btn " data-lang="kk">KZ</button>
+      </div>
+    </div>
     <!--<a href="">Контакты</a>-->
   </nav>
   <div class="container" id="home">
-    <button onclick="go(1)">Карта со всеми парковками</button>
-    <button onclick="go(2)">Карта магазинов с возможностью подъехать на грузовике</button>
-    <button onclick="go(3)">Outlet(Аутлеты)</button>
-    <button onclick="go(4)">Autohof</button>
-    <button onclick="go(5)">Карта DKV</button>
-    <button onclick="go(6)">Карта DKV 2</button>
-    <button onclick="go(7)">Карта заправки газовых баллонов</button>
-    <button onclick="go(8)">Карта бесплатных душей</button>
-    <button onclick="go(9)">Карта мест в промзоне</button>
-    <button onclick="go(10)">Карта стиральных машин</button>
-    <button onclick="go(11)">МЕГА КАРТА ПО ЕВРОПЕ</button>
-    <button onclick="go(12)">Паркинг рядом с водоемом</button>
-    <button onclick="go(13)">Покупка палет</button>
-    <button onclick="go(14)">Карта магазинов HALAL(ХАЛЯЛЬ)</button><!---->
+    <button onclick="go(1)" data-i18n="map1">Карта со всеми парковками</button>
+    <button onclick="go(2)" data-i18n="map2">Карта магазинов с возможностью подъехать на грузовике</button>
+    <button onclick="go(3)" data-i18n="map3">Outlet(Аутлеты)</button>
+    <button onclick="go(4)" data-i18n="map4">Autohof</button>
+    <button onclick="go(5)" data-i18n="map5">Карта DKV</button>
+    <button onclick="go(6)" data-i18n="map6">Карта DKV 2</button>
+    <button onclick="go(7)" data-i18n="map7">Карта заправки газовых баллонов</button>
+    <button onclick="go(8)" data-i18n="map8">Карта бесплатных душей</button>
+    <button onclick="go(9)" data-i18n="map9">Карта мест в промзоне</button>
+    <button onclick="go(10)" data-i18n="map10">Карта стиральных машин</button>
+    <button onclick="go(11)" data-i18n="map11">МЕГА КАРТА ПО ЕВРОПЕ</button>
+    <button onclick="go(12)" data-i18n="map12">Паркинг рядом с водоемом</button>
+    <button onclick="go(13)" data-i18n="map13">Покупка палет</button>
+    <button onclick="go(14)" data-i18n="map14">Карта магазинов HALAL(ХАЛЯЛЬ)</button><!---->
   </div>
 
   <footer class="footer">
-    <h4 class="footertext">Написать нам:</h4>
+    <h4 class="footertext" data-i18n="contact">Написать нам:</h4>
     <a href="https://wa.me/+375291555973" target="_blank" class="icon whatsapp">
       <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
     </a>

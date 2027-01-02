@@ -194,3 +194,52 @@ button:hover {
     height: 60px;
   }
 }
+
+/* ===== LANGUAGE SWITCHER ===== */
+.language-block {
+  margin: 35px 12px 25px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  text-align: center;
+}
+
+.language-block h3 {
+  color: white;
+  font-size: 20px;
+  font-weight: normal;
+  margin: 0 0 12px;
+}
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.language-grid .lang-btn {
+  padding: 10px 5px;
+  min-width: 0;
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 12px;
+  font-size: 16px;
+  transition: 0.25s;
+}
+
+.language-grid .lang-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.language-grid .lang-btn.active {
+  background: white;
+  color: #333;
+  border-color: white;
+}
+
+/* Меню прокручивается на маленьких экранах */
+nav {
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding-bottom: 25px;
+}

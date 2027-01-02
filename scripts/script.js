@@ -1,3 +1,221 @@
+
+const translations = {
+  ru: {
+    title: "Карты для дальнобойщиков",
+    qr: "QR-код сайта",
+    discount: "Скидочные карты",
+    loader: "Загрузка автовоза",
+    language: "Язык:",
+    contact: "Написать нам:",
+    map1: "Карта со всеми парковками",
+    map2: "Магазины с подъездом для грузовиков",
+    map3: "Outlet (Аутлеты)",
+    map4: "Autohof",
+    map5: "Карта DKV",
+    map6: "Карта DKV 2",
+    map7: "Заправка газовых баллонов",
+    map8: "Карта бесплатных душей",
+    map9: "Парковки в промышленных зонах",
+    map10: "Карта стиральных машин",
+    map11: "МЕГА КАРТА ЕВРОПЫ",
+    map12: "Паркинг рядом с водоёмом",
+    map13: "Покупка палет",
+    map14: "Магазины HALAL (ХАЛЯЛЬ)"
+  },
+
+  en: {
+    title: "Maps for truck drivers",
+    qr: "Website QR code",
+    discount: "Discount cards",
+    loader: "Car transporter loading",
+    language: "Language:",
+    contact: "Contact us:",
+    map1: "Map of all truck parking areas",
+    map2: "Truck-accessible shops",
+    map3: "Outlets",
+    map4: "Autohof",
+    map5: "DKV map",
+    map6: "DKV map 2",
+    map7: "LPG cylinder refill stations",
+    map8: "Free shower locations",
+    map9: "Industrial area parking",
+    map10: "Laundry facilities map",
+    map11: "EUROPE MEGA MAP",
+    map12: "Parking near water",
+    map13: "Pallet purchasing",
+    map14: "HALAL shops map"
+  },
+
+  be: {
+    title: "Карты для дальнабойшчыкаў",
+    qr: "QR-код сайта",
+    discount: "Зніжкавыя карткі",
+    loader: "Загрузка аўтавоза",
+    language: "Мова:",
+    contact: "Напісаць нам:",
+    map1: "Карта ўсіх парковак",
+    map2: "Крамы з пад'ездам для грузавікоў",
+    map3: "Outlet (Аўлеты)",
+    map4: "Autohof",
+    map5: "Карта DKV",
+    map6: "Карта DKV 2",
+    map7: "Запраўка газавых балонаў",
+    map8: "Карта бясплатных душаў",
+    map9: "Паркоўкі ў прамысловых зонах",
+    map10: "Карта пральных машын",
+    map11: "МЕГА КАРТА ЕЎРОПЫ",
+    map12: "Паркоўка каля вадаёма",
+    map13: "Купля паддонаў",
+    map14: "Крамаў HALAL"
+  },
+
+  uk: {
+    title: "Карти для далекобійників",
+    qr: "QR-код сайту",
+    discount: "Дисконтні картки",
+    loader: "Завантаження автовоза",
+    language: "Мова:",
+    contact: "Написати нам:",
+    map1: "Карта всіх парковок",
+    map2: "Магазини з під'їздом для вантажівок",
+    map3: "Outlet (Аутлети)",
+    map4: "Autohof",
+    map5: "Карта DKV",
+    map6: "Карта DKV 2",
+    map7: "Заправка газових балонів",
+    map8: "Карта безкоштовних душових",
+    map9: "Парковки в промислових зонах",
+    map10: "Карта пральних машин",
+    map11: "МЕГА КАРТА ЄВРОПИ",
+    map12: "Парковка біля водойми",
+    map13: "Купівля палет",
+    map14: "Магазини HALAL"
+  },
+
+  pl: {
+    title: "Mapy dla kierowców ciężarówek",
+    qr: "Kod QR strony",
+    discount: "Karty rabatowe",
+    loader: "Załadunek autotransportera",
+    language: "Język:",
+    contact: "Napisz do nas:",
+    map1: "Mapa wszystkich parkingów",
+    map2: "Sklepy z dojazdem dla ciężarówek",
+    map3: "Outlety",
+    map4: "Autohof",
+    map5: "Mapa DKV",
+    map6: "Mapa DKV 2",
+    map7: "Stacje napełniania butli gazowych",
+    map8: "Darmowe prysznice",
+    map9: "Parkingi w strefach przemysłowych",
+    map10: "Mapa pralek",
+    map11: "WIELKA MAPA EUROPY",
+    map12: "Parking przy zbiorniku wodnym",
+    map13: "Kupno palet",
+    map14: "Sklepy HALAL"
+  },
+
+  lt: {
+    title: "Žemėlapiai sunkvežimių vairuotojams",
+    qr: "Svetainės QR kodas",
+    discount: "Nuolaidų kortelės",
+    loader: "Automobilių transporterio pakrovimas",
+    language: "Kalba:",
+    contact: "Susisiekite su mumis:",
+    map1: "Visų sunkvežimių stovėjimo aikštelių žemėlapis",
+    map2: "Parduotuvės su privažiavimu sunkvežimiams",
+    map3: "Išparduotuvės",
+    map4: "Autohof",
+    map5: "DKV žemėlapis",
+    map6: "DKV žemėlapis 2",
+    map7: "Dujų balionų pildymo vietos",
+    map8: "Nemokami dušai",
+    map9: "Pramoninių zonų stovėjimo aikštelės",
+    map10: "Skalbimo mašinų žemėlapis",
+    map11: "DIDYSIS EUROPOS ŽEMĖLAPIS",
+    map12: "Stovėjimo aikštelė prie vandens telkinio",
+    map13: "Padėklų pirkimas",
+    map14: "HALAL parduotuvės"
+  },
+
+  uz: {
+    title: "Yuk mashinasi haydovchilari uchun xaritalar",
+    qr: "Sayt QR-kodi",
+    discount: "Chegirma kartalari",
+    loader: "Avtovozni yuklash",
+    language: "Til:",
+    contact: "Biz bilan bog'laning:",
+    map1: "Barcha avtoturargohlar xaritasi",
+    map2: "Yuk mashinalari kira oladigan do'konlar",
+    map3: "Outlet do'konlari",
+    map4: "Autohof",
+    map5: "DKV xaritasi",
+    map6: "DKV xaritasi 2",
+    map7: "Gaz ballonlarini to'ldirish joylari",
+    map8: "Bepul dushlar xaritasi",
+    map9: "Sanoat hududlaridagi avtoturargohlar",
+    map10: "Kir yuvish mashinalari xaritasi",
+    map11: "YEVROPANING MEGA XARITASI",
+    map12: "Suv havzasi yaqinidagi avtoturargoh",
+    map13: "Poddon sotib olish",
+    map14: "HALAL do'konlari xaritasi"
+  },
+
+  kk: {
+    title: "Жүк көлігі жүргізушілеріне арналған карталар",
+    qr: "Сайттың QR-коды",
+    discount: "Жеңілдік карталары",
+    loader: "Автовозды тиеу",
+    language: "Тіл:",
+    contact: "Бізге жазыңыз:",
+    map1: "Барлық тұрақтардың картасы",
+    map2: "Жүк көлігі кіре алатын дүкендер",
+    map3: "Аутлеттер",
+    map4: "Autohof",
+    map5: "DKV картасы",
+    map6: "DKV картасы 2",
+    map7: "Газ баллондарын толтыру орындары",
+    map8: "Тегін душтар картасы",
+    map9: "Өнеркәсіптік аймақтардағы тұрақтар",
+    map10: "Кір жуғыш машиналар картасы",
+    map11: "ЕУРОПАНЫҢ МЕГА КАРТАСЫ",
+    map12: "Су айдыны жанындағы тұрақ",
+    map13: "Паллет сатып алу",
+    map14: "HALAL дүкендерінің картасы"
+  }
+};
+
+function setLanguage(lang) {
+  const selected = translations[lang];
+  if (!selected) return;
+  document.documentElement.lang = lang;
+  document.title = selected.title + " | TruckFarer";
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+    const key = element.dataset.i18n;
+    if (selected[key]) {
+      element.textContent = selected[key];
+    }
+  });
+  document.querySelectorAll(".lang-btn").forEach(button => {
+    button.classList.toggle(
+      "active",
+      button.dataset.lang === lang
+    );
+  });
+
+  localStorage.setItem("truckfarerLanguage", lang);
+}
+// Обработка нажатий на языки
+document.querySelectorAll(".lang-btn").forEach(button => {
+  button.addEventListener("click", () => {
+    setLanguage(button.dataset.lang);
+  });
+});
+
+// Загружаем сохранённый язык
+const savedLanguage = localStorage.getItem("truckfarerLanguage") || "ru";
+setLanguage(savedLanguage);
+
 function toggleMenu() {
   const menu = document.getElementById('menu');
   const burger = document.getElementById('burger');
